@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "1be56dc2ee18",
+      "url": "https://fr.linkedin.com/posts/cyril-martinez-b2155523_chatgpt-ads-passe-au-cpa-cible-et-vu-les-activity-7525862037822881792-W-VZ",
+      "titre": "Guide complet ChatGPT Ads et CPA ciblé",
+      "resume": "Un guide pratique téléchargeable expliquant l'optimisation des campagnes publicitaires avec ChatGPT Ads et le CPA ciblé. Idéal pour structurer et tester de nouveaux concepts publicitaires.",
+      "categorie": "IA & outils",
+      "tags": [
+        "chatgpt ads",
+        "cpa cible",
+        "media buying",
+        "social ads",
+        "guide pub"
+      ],
+      "auteur": "Cyril Martinez",
+      "type_auteur": "freelance",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "commentaire",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-11-30"
+    },
+    {
       "id": "147565a7184c",
       "url": "https://fr.linkedin.com/posts/th%C3%A9o-rossi_jai-command%C3%A9-15-vsl-%C3%A0-un-copywriter-de-mon-activity-7520469625738792960-3Ea5",
       "titre": "Méthode d'écriture de VSL et 5 tests d'angles publicitaires",
@@ -3902,7 +3924,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-11-29T01:22:02+00:00",
+  "mis_a_jour_le": "2026-11-30T01:58:54+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
