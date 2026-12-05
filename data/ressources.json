@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "id": "a0e2a125265d",
+      "url": "https://fr.linkedin.com/posts/arthurpires-_aprs-studio-x-tiktok-activity-7525476382727061504-WL_0",
+      "titre": "Kit complet de création publicitaire TikTok Ads par APRS Studio",
+      "resume": "Un ensemble complet de ressources gratuites incluant fiches techniques, storyboards vidéo, déclinaisons d'ads A/B et formats UGC. Idéal pour concevoir et tester des créas TikTok Ads performantes.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "tiktok ads",
+        "ugc",
+        "storyboard vidéo",
+        "creative testing",
+        "templates pub"
+      ],
+      "auteur": "APRS Studio",
+      "type_auteur": "agence",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-05"
+    },
+    {
+      "id": "e9da91f7c29c",
+      "url": "https://fr.linkedin.com/pulse/lia-produit-le-brief-d%C3%A9cide-j%C3%A9r%C3%B4me-bourgeois-xewfe",
+      "titre": "Diagnostic d'efficacité des briefs et créations publicitaires",
+      "resume": "Un outil de diagnostic rapide pour évaluer la qualité de ses briefs créatifs, ses tests et son usage de l'IA. Il fournit un plan d'action opérationnel en 3 étapes pour optimiser ses créas publicitaires.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "creative testing",
+        "audit créa",
+        "ia publicitaire"
+      ],
+      "auteur": "Jérôme Bourgeois",
+      "type_auteur": "freelance",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-05"
+    },
+    {
+      "id": "6e421e7ce398",
+      "url": "https://agniverse.co/ugc-brief-for-apps",
+      "titre": "Template de brief UGC pour applications mobiles",
+      "resume": "Ce template d'agence permet de briefer les créateurs UGC pour des applications mobiles. Il structure chaque brief sur une page avec des hooks, le moment de déclic visuel et les critères d'évaluation.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "UGC",
+        "application mobile",
+        "template",
+        "création publicitaire"
+      ],
+      "auteur": "Agniverse Media",
+      "type_auteur": "agence",
+      "domaine": "agniverse.co",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-05"
+    },
+    {
       "id": "1be56dc2ee18",
       "url": "https://fr.linkedin.com/posts/cyril-martinez-b2155523_chatgpt-ads-passe-au-cpa-cible-et-vu-les-activity-7525862037822881792-W-VZ",
       "titre": "Guide complet ChatGPT Ads et CPA ciblé",
@@ -3924,7 +3989,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-03T20:34:29+00:00",
+  "mis_a_jour_le": "2026-12-05T02:30:02+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
