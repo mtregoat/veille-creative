@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "id": "c3a0f8ce8956",
+      "url": "https://metricool.com/fr/etude-reseaux-sociaux",
+      "titre": "Étude des Réseaux Sociaux 2027 : tendances et chiffres clés",
+      "resume": "Rapport téléchargeable analysant 317 millions de publications pour décrypter les tendances et taux d'engagement sur les plateformes. Idéal pour orienter ses concepts et formats publicitaires.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "tendances social media",
+        "étude réseaux sociaux",
+        "benchmarks social ads",
+        "stratégie de contenu"
+      ],
+      "auteur": "Metricool",
+      "type_auteur": "outil",
+      "domaine": "metricool.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-06"
+    },
+    {
+      "id": "e1f050258666",
+      "url": "https://fr.linkedin.com/posts/mathias-durante-573b67227_lumapartner-ia-iag%C3%A9n%C3%A9rative-activity-7533082897990258688-a9Ib",
+      "titre": "Pack de prompts IA pour générer des publicités et fiches produits à partir d'une photo",
+      "resume": "Une sélection de prompts d'IA générative offerts sur demande pour créer des spots publicitaires et des visuels produits à partir d'une simple image. Idéal pour accélérer la production créative et générer de nouveaux concepts publicitaires.",
+      "categorie": "IA & outils",
+      "tags": [
+        "Prompts IA",
+        "Génération vidéo",
+        "Création pub",
+        "UGC"
+      ],
+      "auteur": "Mathias Durante",
+      "type_auteur": "freelance",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "commentaire",
+      "pertinence": 7,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-06"
+    },
+    {
+      "id": "a5cc05934955",
+      "url": "https://agniverse.co/creator-handbook",
+      "titre": "Guide de création UGC viral pour applications",
+      "resume": "Système complet et guide pratique conçu par une agence pour tourner et publier des vidéos UGC virales. Idéal pour concevoir des briefs UGC et des concepts vidéo.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "ugc",
+        "guide créatif",
+        "tiktok",
+        "instagram"
+      ],
+      "auteur": "Agniverse Media",
+      "type_auteur": "agence",
+      "domaine": "agniverse.co",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2026-12-06"
+    },
+    {
       "id": "a0e2a125265d",
       "url": "https://fr.linkedin.com/posts/arthurpires-_aprs-studio-x-tiktok-activity-7525476382727061504-WL_0",
       "titre": "Kit complet de création publicitaire TikTok Ads par APRS Studio",
@@ -3989,7 +4052,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-05T02:30:02+00:00",
+  "mis_a_jour_le": "2026-12-06T01:45:11+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
