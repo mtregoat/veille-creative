@@ -1,6 +1,72 @@
 {
   "items": [
     {
+      "id": "3c4975ddd94e",
+      "url": "https://fr.linkedin.com/posts/maxencetison_oui-des-gens-payent-pour-regarder-la-suite-activity-7531259430835884034-jfBk",
+      "titre": "Workflow de génération vidéo IA 9:16 avec Seedance 2.5",
+      "resume": "Un workflow à dupliquer pour générer des vidéos IA au format vertical 9:16 de 15 secondes avec des briefs précis. Très utile pour concevoir et tester des formats vidéo courts en social ads.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "vidéo IA",
+        "workflow",
+        "format 9:16",
+        "créa vidéo",
+        "brief"
+      ],
+      "auteur": "Maxence Tison",
+      "type_auteur": "freelance",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "commentaire",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-09"
+    },
+    {
+      "id": "7aba337ce244",
+      "url": "https://fr.linkedin.com/posts/pariscreatorweek_viginium-activity-7526599239909560320-oM6M",
+      "titre": "Checklist pour brief de campagne d'influence et de création",
+      "resume": "Une checklist pratique pour vérifier les points essentiels d'un brief créateur avant sa validation. Elle aide à cadrer l'audience, la vérification des données et les révisions de scripts.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "checklist",
+        "influence",
+        "script",
+        "créateurs"
+      ],
+      "auteur": "Paris Creator Week",
+      "type_auteur": "autre",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-09"
+    },
+    {
+      "id": "be3f9400eb3a",
+      "url": "https://www.linkedin.com/posts/matthew-gittleson_i-went-through-the-top-24-ugc-videos-of-15-activity-7535645529947443200-Tddh",
+      "titre": "Swipe file de 360 vidéos UGC virales pour applications",
+      "resume": "Une base de données recensant 360 vidéos UGC ayant dépassé le million de vues sur TikTok pour 15 applications virales. Chaque vidéo est catégorisée par format publicitaire avec son script exact et le lien d'origine.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "ugc",
+        "swipe file",
+        "tiktok ads",
+        "formats vidéo",
+        "inspiration créative"
+      ],
+      "auteur": "Matthew Gittleson",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "commentaire",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-09"
+    },
+    {
       "id": "a0d8e9c830c4",
       "url": "https://fr.linkedin.com/posts/noe-porchiercizaire_ta-stack-contenu-avec-claude-cest-juste-activity-7531350313807835137-Wv6H",
       "titre": "Guide stack contenu et 8 prompts Claude prêts à copier",
@@ -4073,7 +4139,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-08T06:46:15+00:00",
+  "mis_a_jour_le": "2026-12-09T04:51:12+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
