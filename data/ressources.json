@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "id": "fd6fe6c345c5",
+      "url": "https://metricool.com/fr/etude-reseaux-sociaux?_gl=1%2A1tm3169%2A_up%2AMQ..%2A_ga%2AMTA5MDgzNjA1MS4xNzY1ODg1MTg4%2A_ga_XNWPVKYTBS%2AczE3NjU4ODUxODckbzEkZzAkdDE3NjU4ODUxODckajYwJGwwJGg3NjI3NTYyMDQ.",
+      "titre": "Étude Réseaux Sociaux 2027 de Metricool",
+      "resume": "Un rapport téléchargeable analysant 317 millions de publications sur dix réseaux sociaux. Il offre une vue complète des performances d'engagement par plateforme pour adapter ses choix créatifs et média.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "réseaux sociaux",
+        "tendances social media",
+        "statistiques",
+        "engagement",
+        "metricool"
+      ],
+      "auteur": "Metricool",
+      "type_auteur": "outil",
+      "domaine": "metricool.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-10"
+    },
+    {
+      "id": "b11758490e7d",
+      "url": "https://www.linkedin.com/posts/diogo-correia-5721a11b9_i-went-through-the-top-20-ugc-videos-of-10-activity-7534934803578662912-eugk",
+      "titre": "Swipe File de 200 Vidéos UGC TikTok & Prompts Claude AI",
+      "resume": "Un swipe file de 200 vidéos UGC virales sur TikTok avec 6 prompts Claude pour les transformer en scripts. Idéal pour modéliser des formats vidéo gagnants et accélérer l'écriture de briefs créatifs.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "UGC",
+        "TikTok Ads",
+        "prompts IA",
+        "briefs créatifs",
+        "swipe file"
+      ],
+      "auteur": "Diogo Correia",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "commentaire",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-10"
+    },
+    {
+      "id": "0cf530310466",
+      "url": "https://www.linkedin.com/posts/alex-olim_i-went-through-the-top-24-ugc-videos-of-14-activity-7532005512960311296-gN9-",
+      "titre": "Swipe File de 336 Vidéos UGC Virales & Prompts Claude",
+      "resume": "Une base de 336 vidéos UGC TikTok ayant dépassé 1M de vues, accompagnée de playbooks par application et de prompts pour générer des accroches. Très pratique pour construire des briefs créateurs axés sur la conversion.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "UGC",
+        "TikTok Ads",
+        "hooks",
+        "briefs créatifs",
+        "swipe file"
+      ],
+      "auteur": "Alex O.",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "commentaire",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-10"
+    },
+    {
+      "id": "de65ba0c9dd8",
+      "url": "https://www.linkedin.com/posts/ecomkalash_100-static-ads-that-will-print-this-black-activity-7526270159146213376-wFd6",
+      "titre": "Swipe File de 100 Statiques Ads E-commerce",
+      "resume": "Un swipe file regroupant 100 publicités statiques e-commerce classées selon 10 formats créatifs (avant/après, bénéfices, comparaison, avis). Parfait pour trouver des idées d'angles et concevoir des créas statiques à forte conversion.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "static ads",
+        "swipe file",
+        "e-commerce",
+        "social ads",
+        "formats pub"
+      ],
+      "auteur": "Kalash Jain",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "commentaire",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-10"
+    },
+    {
       "id": "3c4975ddd94e",
       "url": "https://fr.linkedin.com/posts/maxencetison_oui-des-gens-payent-pour-regarder-la-suite-activity-7531259430835884034-jfBk",
       "titre": "Workflow de génération vidéo IA 9:16 avec Seedance 2.5",
@@ -4139,7 +4227,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-09T04:51:12+00:00",
+  "mis_a_jour_le": "2026-12-10T08:52:51+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
