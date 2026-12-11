@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "6c7f08c800b6",
+      "url": "https://www.figma.com/fr-fr/communaute/publicites-web/modeles-annonces-facebook",
+      "titre": "Modèles gratuits personnalisables d’annonces Facebook",
+      "resume": "Une sélection de templates Figma gratuits et modifiables conçus pour créer des publicités Facebook. Utile pour concevoir rapidement des déclinaisons visuelles et tester différents formats d'annonces.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "templates facebook ads",
+        "figma",
+        "créa publicitaire",
+        "formats pub"
+      ],
+      "auteur": "Figma",
+      "type_auteur": "outil",
+      "domaine": "figma.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-11"
+    },
+    {
       "id": "fd6fe6c345c5",
       "url": "https://metricool.com/fr/etude-reseaux-sociaux?_gl=1%2A1tm3169%2A_up%2AMQ..%2A_ga%2AMTA5MDgzNjA1MS4xNzY1ODg1MTg4%2A_ga_XNWPVKYTBS%2AczE3NjU4ODUxODckbzEkZzAkdDE3NjU4ODUxODckajYwJGwwJGg3NjI3NTYyMDQ.",
       "titre": "Étude Réseaux Sociaux 2027 de Metricool",
@@ -4227,7 +4248,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-10T08:52:51+00:00",
+  "mis_a_jour_le": "2026-12-11T10:21:28+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
