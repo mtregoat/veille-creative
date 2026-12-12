@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "20c8155fedce",
+      "url": "https://alexandreturcotte.substack.com/p/les-secrets-creatifs-de-tiktok-devoiles",
+      "titre": "Guide pratique créatif TikTok (34 pages)",
+      "resume": "Un guide officiel de 34 pages couvrant l'idéation, la production et l'optimisation des vidéos TikTok. Il donne des méthodes concrètes pour travailler ses hooks, son audio et ses appels à l'action.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "TikTok Ads",
+        "guide vidéo",
+        "hooks",
+        "stratégie créative",
+        "formats publicitaires"
+      ],
+      "auteur": "TikTok",
+      "type_auteur": "marque",
+      "domaine": "alexandreturcotte.substack.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-12"
+    },
+    {
+      "id": "95bf121400da",
+      "url": "https://www.linkedin.com/posts/denis-kim-06b388258_my-recent-post-on-creative-strategy-generated-activity-7534400647060807680-iwLf",
+      "titre": "Walkthrough du système complet de stratégie créative DTC (41 min)",
+      "resume": "Une vidéo explicative complète montrant les workflows créatifs, la structure d'équipe et l'infrastructure de données utilisées par les grandes marques DTC. Utile pour organiser son process de production et de scaling publicitaire.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "stratégie créative",
+        "dtc",
+        "scaling",
+        "workflow créatif",
+        "social ads"
+      ],
+      "auteur": "Denis Kim",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-12"
+    },
+    {
       "id": "6c7f08c800b6",
       "url": "https://www.figma.com/fr-fr/communaute/publicites-web/modeles-annonces-facebook",
       "titre": "Modèles gratuits personnalisables d’annonces Facebook",
@@ -4248,7 +4292,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-11T10:21:28+00:00",
+  "mis_a_jour_le": "2026-12-12T10:34:52+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
