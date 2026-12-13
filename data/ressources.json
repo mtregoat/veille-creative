@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "32821a128c17",
+      "url": "https://hypedhaka.com/creative-and-campaign-brief-template-download",
+      "titre": "Kit de templates de brief créatif et brief de campagne",
+      "resume": "Un ensemble de modèles téléchargeables aux formats DOC et PDF pour cadrer ses briefs de campagne publicitaire. Émis par une agence, il permet de structurer la transmission des besoins aux équipes créatives.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "brief de campagne",
+        "template agence",
+        "pdf téléchargeable"
+      ],
+      "auteur": "Hyped",
+      "type_auteur": "agence",
+      "domaine": "hypedhaka.com",
+      "langue": "en",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-13"
+    },
+    {
       "id": "20c8155fedce",
       "url": "https://alexandreturcotte.substack.com/p/les-secrets-creatifs-de-tiktok-devoiles",
       "titre": "Guide pratique créatif TikTok (34 pages)",
@@ -4292,7 +4313,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-12T10:34:52+00:00",
+  "mis_a_jour_le": "2026-12-13T08:41:22+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
