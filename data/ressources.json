@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "9c88363c66e3",
+      "url": "https://www.prompt-agency.io/blog/brief-creatif",
+      "titre": "Brief créatif : modèle en 8 points et exemple pour publicités",
+      "resume": "Un framework et modèle complet de brief créatif en 8 points conçu par une agence social ads, fourni avec un exemple rédigé. Indispensable pour briefer efficacement des monteurs ou créateurs UGC sur Meta, TikTok et YouTube Ads.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "framework",
+        "meta ads",
+        "ugc",
+        "tiktok ads"
+      ],
+      "auteur": "Prompt Agency",
+      "type_auteur": "agence",
+      "domaine": "prompt-agency.io",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "web",
+      "ajoute_le": "2026-12-14"
+    },
+    {
+      "id": "e3544e64382b",
+      "url": "https://louisemoureyy.substack.com/p/jai-donne-1-180-hooks-a-claude-maintenant",
+      "titre": "Correcteur de hooks Claude - Skill gratuit basé sur 1 180 hooks",
+      "resume": "Un skill Claude gratuit utilisable directement pour analyser, noter et décliner vos hooks vidéo en 5 versions optimisées. Idéal pour retravailler les accroches de vos publicités.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks",
+        "claude ia",
+        "vidéo",
+        "copywriting",
+        "accroches"
+      ],
+      "auteur": "Louise Mourey",
+      "type_auteur": "freelance",
+      "domaine": "louisemoureyy.substack.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-14"
+    },
+    {
       "id": "32821a128c17",
       "url": "https://hypedhaka.com/creative-and-campaign-brief-template-download",
       "titre": "Kit de templates de brief créatif et brief de campagne",
@@ -4313,7 +4357,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-13T08:41:22+00:00",
+  "mis_a_jour_le": "2026-12-14T08:59:46+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
