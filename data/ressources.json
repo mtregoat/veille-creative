@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "71e3f7fa3479",
+      "url": "https://fr.linkedin.com/posts/tonyberthome_il-y-a-un-truc-que-lia-ne-menl%C3%A8vera-jamais-activity-7531351391064330240-6Dd7",
+      "titre": "Workflow Claude pour produire 500 ads par mois",
+      "resume": "Workflow d'IA proposé par une agence social ads pour automatiser et accélérer la production créative d'annonces. Idéal pour décliner rapidement des angles et briefs de publicités.",
+      "categorie": "IA & outils",
+      "tags": [
+        "Workflow",
+        "Claude IA",
+        "Social Ads",
+        "Production créative"
+      ],
+      "auteur": "datashake / Tony Berthomé",
+      "type_auteur": "agence",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "commentaire",
+      "pertinence": 9,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-15"
+    },
+    {
+      "id": "bdd99a1ab2d1",
+      "url": "https://fr.linkedin.com/posts/raphael-malka-textile-entrepreneur_jai-r%C3%A9alis%C3%A9-un-teaser-%C3%A0-50k-dont-je-suis-activity-7532354453371420672-0qWU",
+      "titre": "Prompts Claude pour la production vidéo et créative",
+      "resume": "Kit de prompts pour générer des scripts et idées créatives rapidement avec l'IA. Utile pour concevoir des concepts publicitaires et accélérer la rédaction.",
+      "categorie": "IA & outils",
+      "tags": [
+        "Prompts IA",
+        "Claude",
+        "Production vidéo",
+        "Script"
+      ],
+      "auteur": "Raphaël Malka",
+      "type_auteur": "freelance",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "commentaire",
+      "pertinence": 7,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-15"
+    },
+    {
+      "id": "0fceea0a395b",
+      "url": "https://virlo.ai/resources/static-ads",
+      "titre": "Static Ads: 35 Styles From 132 Meta Ads by Funnel Stage",
+      "resume": "Swipe file complet de 132 publicités statiques Meta classées en 35 styles selon l'entonnoir de conversion, incluant un prompt pour rédiger des briefs.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "statiques",
+        "swipe file",
+        "meta ads",
+        "briefs"
+      ],
+      "auteur": "Virlo",
+      "type_auteur": "outil",
+      "domaine": "virlo.ai",
+      "langue": "en",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-15"
+    },
+    {
+      "id": "b892ad488002",
+      "url": "https://virlo.ai/resources",
+      "titre": "Free Social Media Marketing Resources and Templates",
+      "resume": "Bibliothèque de 73 ressources gratuites incluant des templates de hooks viraux, des playbooks UGC et des swipe files de publicités gagnantes. Idéal pour trouver l'inspiration et structurer ses scripts publicitaires pour TikTok et Instagram.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "hooks",
+        "UGC",
+        "swipe file",
+        "scripts pub"
+      ],
+      "auteur": "Virlo",
+      "type_auteur": "outil",
+      "domaine": "virlo.ai",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "boule de neige",
+      "ajoute_le": "2026-12-15"
+    },
+    {
       "id": "9c88363c66e3",
       "url": "https://www.prompt-agency.io/blog/brief-creatif",
       "titre": "Brief créatif : modèle en 8 points et exemple pour publicités",
@@ -4357,7 +4441,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-14T08:59:46+00:00",
+  "mis_a_jour_le": "2026-12-15T14:59:09+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
