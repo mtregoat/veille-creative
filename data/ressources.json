@@ -1,6 +1,71 @@
 {
   "items": [
     {
+      "id": "6bb814ce0ef9",
+      "url": "https://www.linkedin.com/posts/raphaelyarish_if-you-run-paid-ads-you-need-this-claude-activity-7529498809345916929-76_B",
+      "titre": "Guide Claude IA pour les Paid Ads (60 compétences et 27 prompts Meta, TikTok & Google)",
+      "resume": "Un guide gratuit rassemblant 27 prompts et 60 workflows conçus pour automatiser les tâches d'un media buyer et creative strategist avec Claude. Il permet d'évaluer la fatigue créative, d'analyser les tests créatifs et de générer des angles sur Meta et TikTok.",
+      "categorie": "IA & outils",
+      "tags": [
+        "claude ia",
+        "prompts paid ads",
+        "creative testing",
+        "meta ads",
+        "tiktok ads"
+      ],
+      "auteur": "Raphael Yarish",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-16"
+    },
+    {
+      "id": "3ae99621dca2",
+      "url": "https://adsbyalvin.gumroad.com/l/meta-ad-creative-brief-template",
+      "titre": "Template de brief créatif pour Meta Ads",
+      "resume": "Un modèle structuré de brief créatif conçu pour accélérer et cadrer la production de publicités Meta Ads. Permet de donner des instructions claires aux créateurs UGC et monteurs vidéo.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "Meta Ads",
+        "template",
+        "production vidéo"
+      ],
+      "auteur": "Ads by Alvin",
+      "type_auteur": "freelance",
+      "domaine": "adsbyalvin.gumroad.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-16"
+    },
+    {
+      "id": "2d465c14c499",
+      "url": "https://www.linkedin.com/posts/bodnarira_48-claude-templates-for-meta-ads-creative-activity-7536965734388903936-qnsC",
+      "titre": "48 templates Claude pour la création de Meta Ads",
+      "resume": "Une collection de 48 templates et prompts Claude couvrant tout le process créatif des Meta Ads, de la recherche client aux hooks et angles. Indispensable pour générer rapidement des concepts et briefs de creative testing.",
+      "categorie": "IA & outils",
+      "tags": [
+        "prompts Claude",
+        "Meta Ads",
+        "angles créatifs",
+        "hooks",
+        "briefs créatifs"
+      ],
+      "auteur": "Ira Bodnar",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-16"
+    },
+    {
       "id": "71e3f7fa3479",
       "url": "https://fr.linkedin.com/posts/tonyberthome_il-y-a-un-truc-que-lia-ne-menl%C3%A8vera-jamais-activity-7531351391064330240-6Dd7",
       "titre": "Workflow Claude pour produire 500 ads par mois",
@@ -4441,7 +4506,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-15T14:59:09+00:00",
+  "mis_a_jour_le": "2026-12-16T09:13:01+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
