@@ -1,6 +1,49 @@
 {
   "items": [
     {
+      "id": "1f84bcc5246f",
+      "url": "https://dash-shot.com/fr/blog/creative-brief-template",
+      "titre": "Modèle de brief créatif gratuit à remplir avec exemple",
+      "resume": "Un template de brief créatif clé en main prêt à être rempli avec des exemples concrétisés pour la vidéo et les annonces publicitaires. Permet aux creative strategists d'aligner les équipes créatives et d'exporter le brief en PDF ou Word.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "template pdf",
+        "gestion de projet pub",
+        "création vidéo"
+      ],
+      "auteur": "Dash-Shot",
+      "type_auteur": "outil",
+      "domaine": "dash-shot.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-17"
+    },
+    {
+      "id": "77e64e64fcbc",
+      "url": "https://yapfactory.com/tools/ugc-brief-builder",
+      "titre": "UGC Brief Builder - Générateur de briefs UGC",
+      "resume": "Un outil interactif gratuit permettant de générer un brief UGC complet en une page avec accroches, messages clés et consignes. Idéal pour cadrer la production de créas vidéo.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "UGC",
+        "template",
+        "vidéo",
+        "social ads"
+      ],
+      "auteur": "Yap Factory",
+      "type_auteur": "outil",
+      "domaine": "yapfactory.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-17"
+    },
+    {
       "id": "04394b416a1d",
       "url": "https://fr.linkedin.com/posts/luc-bermond_les-couleurs-de-2027-activity-7536693986606911491-bnxx",
       "titre": "Grille d'audit Pinterest et Pinterest Ads en 70 points",
@@ -4975,7 +5018,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-17T01:26:34+00:00",
+  "mis_a_jour_le": "2026-12-17T23:40:15+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
