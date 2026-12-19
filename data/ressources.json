@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "1d02aee8b39f",
+      "url": "https://fr.linkedin.com/posts/charles-azoulay_claude-sort-8-hooks-par-id%C3%A9e-on-la-confront%C3%A9-activity-7534889349834903552-ljoj",
+      "titre": "Kit de 12 Frameworks de Hooks, Base Airtable & Prompt Claude",
+      "resume": "Une ressource complète combinant 12 frameworks d'accroches, une base Airtable à dupliquer et un prompt Claude pour générer des hooks performants. Parfait pour rédiger et tester rapidement les premières lignes de créations publicitaires.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks",
+        "airtable",
+        "claude ia",
+        "copywriting",
+        "framework"
+      ],
+      "auteur": "Charles Azoulay",
+      "type_auteur": "agence",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "commentaire",
+      "pertinence": 9,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-18"
+    },
+    {
       "id": "1f84bcc5246f",
       "url": "https://dash-shot.com/fr/blog/creative-brief-template",
       "titre": "Modèle de brief créatif gratuit à remplir avec exemple",
@@ -5018,7 +5040,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-17T23:40:15+00:00",
+  "mis_a_jour_le": "2026-12-18T23:44:52+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
