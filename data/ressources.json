@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "fec6b4a7f838",
+      "url": "https://gamma.app/docs/17-HOOKS-THAT-SELL-YOUR-IDEAL-CLIENT-LIKE-CRAZY-gnwpwmbn19j9kzn?mode=doc",
+      "titre": "Swipe file : 17+ hooks vidéo pour captiver son client idéal",
+      "resume": "Un document Gamma regroupant plus de 17 exemples d'accroches visuelles et verbales pour publicités vidéo. Idéal pour s'inspirer lors de la rédaction de scripts UGC ou social ads.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks",
+        "swipe file",
+        "scripts vidéo",
+        "créas publicitaires",
+        "UGC"
+      ],
+      "auteur": "",
+      "type_auteur": "autre",
+      "domaine": "gamma.app",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-19"
+    },
+    {
       "id": "1d02aee8b39f",
       "url": "https://fr.linkedin.com/posts/charles-azoulay_claude-sort-8-hooks-par-id%C3%A9e-on-la-confront%C3%A9-activity-7534889349834903552-ljoj",
       "titre": "Kit de 12 Frameworks de Hooks, Base Airtable & Prompt Claude",
@@ -5040,7 +5062,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-18T23:44:52+00:00",
+  "mis_a_jour_le": "2026-12-19T23:08:52+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
