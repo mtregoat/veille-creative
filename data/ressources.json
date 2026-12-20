@@ -1,6 +1,238 @@
 {
   "items": [
     {
+      "id": "6634e17b92ed",
+      "url": "https://dhsdigital.substack.com/p/30-quel-votre-niveau-de-diversite",
+      "titre": "#30 - Quel est votre niveau de diversité créative sur Meta Ads ? Faites le test!",
+      "resume": "Un test guidé pour évaluer sa diversité créative sur Meta Ads et comprendre comment alimenter l'algorithme en formats variés. Utile pour structurer son plan de production publicitaire mensuel.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "diversité créative",
+        "Meta Ads",
+        "test",
+        "stratégie publicitaire"
+      ],
+      "auteur": "DHS Digital",
+      "type_auteur": "autre",
+      "domaine": "dhsdigital.substack.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "aa7a4e910d23",
+      "url": "https://blogfr.influence4you.com/telechargez-gratuitement-notre-guide-live-shopping-et-influence-marketing/",
+      "titre": "Guide Live Shopping et Influence Marketing",
+      "resume": "Guide pratique complet pour intégrer le live shopping et l'influence dans sa stratégie marketing. Utile pour concevoir des campagnes et des formats vidéo engageants.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "live shopping",
+        "influence marketing",
+        "guide",
+        "stratégie"
+      ],
+      "auteur": "Influence4You",
+      "type_auteur": "agence",
+      "domaine": "blogfr.influence4you.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 7,
+      "source": "boule de neige",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "4fd87d721782",
+      "url": "https://midi-uncle-668.notion.site/The-Big-Book-of-Static-Ad-Frameworks-20d2d112beef800b879ef6166764b1af",
+      "titre": "The Big Book of Static Ad Frameworks",
+      "resume": "Recueil complet de frameworks de publicités statiques créé par l'agence Ad Oven, incluant des exemples, des analyses stratégiques et des liens vers des swipe files pour booster l'idéation de créas.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "statique",
+        "frameworks",
+        "swipe file",
+        "agence"
+      ],
+      "auteur": "Ad Oven",
+      "type_auteur": "agence",
+      "domaine": "midi-uncle-668.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 10,
+      "source": "recherche",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "0cd874679f77",
+      "url": "https://docs.google.com/document/d/1L48_le5j2XwBn4gM-oClNEGSWC1SXp8t7Hcxo8EhpbQ/edit?tab=t.0",
+      "titre": "FRSH - Swipe File (AI Ads, Angles, Formats)",
+      "resume": "Banque de publicités gagnantes, d'angles et de formats orientés IA par l'agence FRSH. Chaque publicité est liée à sa version en direct dans la bibliothèque publicitaire pour l'inspiration créative.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "swipe file",
+        "publicité IA",
+        "formats",
+        "angles"
+      ],
+      "auteur": "FRSH",
+      "type_auteur": "agence",
+      "domaine": "docs.google.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "recherche",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "932936754d80",
+      "url": "https://www.linkedin.com/posts/zach-schieffer_my-team-put-together-250-emails-organized-share-7533618988703154178-OGqz",
+      "titre": "250 Emails Swipe File by Levels of Awareness",
+      "resume": "Une banque de 250 e-mails classés selon les 5 niveaux de conscience de l'audience (provenant de 36 marques de suppléments). Idéal pour concevoir des angles publicitaires et du copywriting percutant selon la maturité de la cible.",
+      "categorie": "Copywriting",
+      "tags": [
+        "swipe file",
+        "copywriting",
+        "niveaux de conscience",
+        "e-mail"
+      ],
+      "auteur": "Zach Schieffer",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "commentaire",
+      "pertinence": 9,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "1b999b10465a",
+      "url": "https://docs.google.com/document/d/1KRgAxlEdgeSzYvm6ebuALI8gHY2gWnNx/export?format=html",
+      "titre": "Meta Creative Testing Product Working Document",
+      "resume": "Template Notion/Google Doc de processus de test créatif sur Meta, incluant l'analyse des concurrents et la structuration des angles. Utile pour cadrer ses briefs et son creative testing.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "creative testing",
+        "meta ads",
+        "template",
+        "processus",
+        "briefs"
+      ],
+      "auteur": "",
+      "type_auteur": "agence",
+      "domaine": "docs.google.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "923e59dcb20e",
+      "url": "https://docs.google.com/document/d/1wMxIpVSZQookjXGPCnn2SLZleM31b5u49lSfwhTbmW4/export?format=txt",
+      "titre": "Find Marketing Angles Context & Mission",
+      "resume": "Framework méthodologique pour identifier et extraire des angles marketing authentiques basés sur la psychologie d'achat. Idéal pour structurer les angles et concepts créatifs de vos campagnes publicitaires.",
+      "categorie": "Angles & concepts",
+      "tags": [
+        "angles marketing",
+        "psychologie d'achat",
+        "framework",
+        "brief créatif"
+      ],
+      "auteur": "",
+      "type_auteur": "autre",
+      "domaine": "docs.google.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "02c3a18d2836",
+      "url": "https://substack.com/@genchin/note/c-328669138",
+      "titre": "12 Static Ad Techniques and AI Prompts Cheat Sheet",
+      "resume": "Une antisèche listant 12 techniques créatives et des prompts IA associés pour générer des idées de publicités statiques en urgence. Idéal pour trouver de nouveaux angles et concepts visuels.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "publicité statique",
+        "prompts IA",
+        "idées de créas",
+        "angles"
+      ],
+      "auteur": "Shlomo Genchin",
+      "type_auteur": "freelance",
+      "domaine": "substack.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "5d06c974550d",
+      "url": "https://www.linkedin.com/posts/zach-schieffer_graza-sold-out-day-1-with-zero-paid-ads-activity-7536833387974529024-Ggei",
+      "titre": "Graza Email Marketing Swipe File & Strategy Guide",
+      "resume": "Un swipe file de 128 emails de la marque Graza décortiqués par mois avec 12 tactiques clés et des exemples de parcours d'accueil. Parfait pour s'inspirer des angles et du copywriting e-commerce.",
+      "categorie": "Copywriting",
+      "tags": [
+        "swipe file",
+        "email marketing",
+        "e-commerce",
+        "tactiques"
+      ],
+      "auteur": "Zach Schieffer",
+      "type_auteur": "freelance",
+      "domaine": "linkedin.com",
+      "langue": "en",
+      "acces": "commentaire",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "5a7eb93fbcfc",
+      "url": "https://vidplate.app/guides/how-to-write-a-creative-brief",
+      "titre": "How to Write a Creative Brief: Template + 3 Examples",
+      "resume": "Un guide complet incluant un template de brief créatif téléchargeable (Word / Google Docs) et trois exemples réels complétés. Idéal pour structurer la production de contenus publicitaires.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "modèle",
+        "exemples",
+        "production vidéo"
+      ],
+      "auteur": "VidPlate",
+      "type_auteur": "agence",
+      "domaine": "vidplate.app",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2026-12-20"
+    },
+    {
+      "id": "7d23caa75a35",
+      "url": "https://gumroad.com/u/hmdstgxu",
+      "titre": "Meta Ads Playbook for B2B SaaS: The Static Ad Persona Framework",
+      "resume": "Playbook basé sur des tests créatifs pour concevoir des publicités statiques performantes pour les SaaS B2B grâce au framework des personae.",
+      "categorie": "Angles & concepts",
+      "tags": [
+        "meta ads",
+        "b2b",
+        "saas",
+        "statique"
+      ],
+      "auteur": "Inconnu",
+      "type_auteur": "freelance",
+      "domaine": "gumroad.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-20"
+    },
+    {
       "id": "fec6b4a7f838",
       "url": "https://gamma.app/docs/17-HOOKS-THAT-SELL-YOUR-IDEAL-CLIENT-LIKE-CRAZY-gnwpwmbn19j9kzn?mode=doc",
       "titre": "Swipe file : 17+ hooks vidéo pour captiver son client idéal",
@@ -5062,7 +5294,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-19T23:08:52+00:00",
+  "mis_a_jour_le": "2026-12-20T23:39:47+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
