@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "dcb70ddc6c45",
+      "url": "https://fr.linkedin.com/posts/alexisvidal_la-strat%C3%A9gie-de-hooks-derri%C3%A8re-144-millions-activity-7533775844100722688-i2mL",
+      "titre": "Stratégie et modèles de hooks basés sur 14,4 millions d'impressions",
+      "resume": "Une ressource regroupant 8 familles de hooks performants et des modèles prêts à copier. Idéal pour structurer les premières secondes de ses créas vidéo ou ses accroches publicitaires.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks",
+        "accroches",
+        "copywriting",
+        "templates",
+        "social ads"
+      ],
+      "auteur": "Alexis Vidal (Skaale x Redak)",
+      "type_auteur": "agence",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-22"
+    },
+    {
       "id": "6634e17b92ed",
       "url": "https://dhsdigital.substack.com/p/30-quel-votre-niveau-de-diversite",
       "titre": "#30 - Quel est votre niveau de diversité créative sur Meta Ads ? Faites le test!",
@@ -5294,7 +5316,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-20T23:39:47+00:00",
+  "mis_a_jour_le": "2026-12-22T02:12:08+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
