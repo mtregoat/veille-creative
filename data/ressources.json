@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "ff5e773d3b06",
+      "url": "https://growthubagency.notion.site/PILLAR-2-PAIN-POINTS-PER-PERSONA-Prompts-3-4-35df06a5b3df809faceddbf1ef982507",
+      "titre": "Framework Notion : extraction de points de douleur pour angles publicitaires",
+      "resume": "Document Notion proposant une méthode et des prompts pour extraire les points de douleur émotionnels des prospects. Idéal pour nourrir les angles et scripts publicitaires avant la rédaction.",
+      "categorie": "Angles & concepts",
+      "tags": [
+        "notion",
+        "prompts chatgpt",
+        "angles publicitaires",
+        "pain points",
+        "copywriting"
+      ],
+      "auteur": "Growth Hub Agency",
+      "type_auteur": "agence",
+      "domaine": "growthubagency.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-24"
+    },
+    {
+      "id": "a3aef32f8dde",
+      "url": "https://thebrandingai.gumroad.com/l/vcnwgl",
+      "titre": "3 000 accroches virales basées sur la psychologie",
+      "resume": "Banque de 3 000 hooks vidéo accompagnés de liens vers des vidéos originales pour capter l'attention dès les premières secondes. Idéal pour concevoir des scripts d'ads vidéo et UGC.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks",
+        "vidéo",
+        "ugc",
+        "psychologie",
+        "scripts"
+      ],
+      "auteur": "The Branding AI",
+      "type_auteur": "autre",
+      "domaine": "thebrandingai.gumroad.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-24"
+    },
+    {
       "id": "dcb70ddc6c45",
       "url": "https://fr.linkedin.com/posts/alexisvidal_la-strat%C3%A9gie-de-hooks-derri%C3%A8re-144-millions-activity-7533775844100722688-i2mL",
       "titre": "Stratégie et modèles de hooks basés sur 14,4 millions d'impressions",
@@ -5316,7 +5360,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-23T00:32:06+00:00",
+  "mis_a_jour_le": "2026-12-24T00:28:14+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
