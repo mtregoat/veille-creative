@@ -1,6 +1,138 @@
 {
   "items": [
     {
+      "id": "2a43288c3705",
+      "url": "https://growthubagency.notion.site/PILLAR-5-SYNTHESIS-PRODUCTION-BRIEFS-Prompts-9-10-35df06a5b3df802a9b5de31b04e437f8",
+      "titre": "Template Notion : Synthèse stratégique et briefs de production publicitaire",
+      "resume": "Un framework Notion fourni par une agence social ads pour synthétiser sa stratégie créative et générer des briefs de production. Il inclut des prompts pour prioriser les angles et structurer le plan de test publicitaire.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "Notion",
+        "créas publicitaires",
+        "angles",
+        "framework"
+      ],
+      "auteur": "Growthub Agency",
+      "type_auteur": "agence",
+      "domaine": "growthubagency.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "recherche",
+      "ajoute_le": "2026-12-25"
+    },
+    {
+      "id": "18b40a531a96",
+      "url": "https://growthubagency.notion.site/PILLAR-4-FORMAT-DIVERSITY-DECISION-Prompts-7-8-35df06a5b3df8072a060ed6e10fea61c",
+      "titre": "Template Notion : Diversité des formats publicitaires et sélection d'angles",
+      "resume": "Une trame Notion proposée par une agence social ads pour varier les formats créatifs face aux algorithmes Meta. Elle fournit des prompts pour associer chaque angle au bon format vidéo ou statique.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "Meta Ads",
+        "formats pub",
+        "angles",
+        "Notion",
+        "créativité"
+      ],
+      "auteur": "Growthub Agency",
+      "type_auteur": "agence",
+      "domaine": "growthubagency.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "recherche",
+      "ajoute_le": "2026-12-25"
+    },
+    {
+      "id": "26535b851f9e",
+      "url": "https://growthubagency.notion.site/SETUP-ONCE-do-this-before-prompts-35df06a5b3df810cacc3fb0e617203e3",
+      "titre": "Template Notion : Base de connaissances pour analyse de scripts et hooks pub",
+      "resume": "Un guide et framework Notion conçu par une agence pour centraliser ses données de performance publicitaire (hooks, verbatims, scripts). Il permet de nourrir une IA pour générer des créas basées sur la donnée.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "Notion",
+        "scripts pub",
+        "hooks",
+        "creative testing",
+        "IA"
+      ],
+      "auteur": "Growthub Agency",
+      "type_auteur": "agence",
+      "domaine": "growthubagency.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "recherche",
+      "ajoute_le": "2026-12-25"
+    },
+    {
+      "id": "253d8e288f00",
+      "url": "https://joeymulcahyguides.notion.site/brandskill",
+      "titre": "Système créatif Notion : Conversion d'URL en système de marque publicitaire",
+      "resume": "Un workflow Notion développé par une agence pour transformer l'URL d'un client en un système créatif complet. Il extrait la stratégie de marque, le ton et les consignes visuelles pour concevoir des publicités.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "Notion",
+        "système créatif",
+        "branding",
+        "brief créatif",
+        "IA"
+      ],
+      "auteur": "Versed",
+      "type_auteur": "agence",
+      "domaine": "joeymulcahyguides.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "recherche",
+      "ajoute_le": "2026-12-25"
+    },
+    {
+      "id": "4441e3e705ff",
+      "url": "https://adcrate.notion.site/The-Ultimate-Ad-Creative-Prompt-List-223d55759195801c9b26e1fdc8a98c96",
+      "titre": "The Ultimate Ad Creative Prompt List",
+      "resume": "Un template Notion regroupant des prompts IA pour extraire les verbatims clients, trouver des angles d'accroches et rédiger des titres pour pubs Meta. Idéal pour nourrir sa recherche créative et alimenter ses briefs publicitaires.",
+      "categorie": "IA & outils",
+      "tags": [
+        "prompts ia",
+        "creative research",
+        "copywriting publicitaire",
+        "hooks",
+        "meta ads"
+      ],
+      "auteur": "Ad Crate",
+      "type_auteur": "outil",
+      "domaine": "adcrate.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-25"
+    },
+    {
+      "id": "94c6a72a5f69",
+      "url": "https://ugcninja.notion.site/Blitz-VIDEO-Brief-1-V-39d918452151809db63fcfb951a3b122",
+      "titre": "Brief vidéo UGC Notion pour Blitz",
+      "resume": "Exemple complet et dupliquable de brief créatif Notion pour des créateurs UGC. Permet de structurer précisément les angles, checklists de publication et directives visuelles pour des pubs vidéo.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "brief créatif",
+        "UGC",
+        "Notion",
+        "script vidéo",
+        "TikTok ads"
+      ],
+      "auteur": "UGC Ninja",
+      "type_auteur": "agence",
+      "domaine": "ugcninja.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-25"
+    },
+    {
       "id": "ff5e773d3b06",
       "url": "https://growthubagency.notion.site/PILLAR-2-PAIN-POINTS-PER-PERSONA-Prompts-3-4-35df06a5b3df809faceddbf1ef982507",
       "titre": "Framework Notion : extraction de points de douleur pour angles publicitaires",
@@ -5360,7 +5492,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-24T00:28:14+00:00",
+  "mis_a_jour_le": "2026-12-25T00:20:16+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
