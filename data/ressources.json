@@ -1,6 +1,49 @@
 {
   "items": [
     {
+      "id": "9bd798a3eaab",
+      "url": "https://fr.linkedin.com/posts/bryangoncalves_jai-mis-toutes-mes-connaissances-tiktok-activity-7536316455336742912-429j",
+      "titre": "Guide TikTok Ads & IA : 50 pages, 13 skills et 4 agents Claude",
+      "resume": "Un guide complet et un kit de 12 prompts Claude pour piloter et analyser ses campagnes TikTok Ads. Permet d'identifier rapidement les vidéos à renouveler et d'optimiser la performance créative.",
+      "categorie": "IA & outils",
+      "tags": [
+        "tiktok ads",
+        "claude ia",
+        "prompts",
+        "creative testing"
+      ],
+      "auteur": "Bryan Goncalves",
+      "type_auteur": "freelance",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-26"
+    },
+    {
+      "id": "2c5926deb0d9",
+      "url": "https://adcrate.notion.site/Nano-Banana-2-GPT-Image-2-Prompt-Document-31ed5575919580d4987ef6056b56122a",
+      "titre": "Document de prompts pour la création d'ads avec l'IA (Nano Banana 2 / GPT)",
+      "resume": "Un document Notion comprenant des prompts de recherche de marque et des templates prêts à l'emploi pour générer des créations publicitaires visuelles avec l'IA. Idéal pour prototyper rapidement des visuels de pub.",
+      "categorie": "IA & outils",
+      "tags": [
+        "prompts IA",
+        "création publicitaire",
+        "Notion",
+        "génération d'images",
+        "templates pub"
+      ],
+      "auteur": "AdCrate",
+      "type_auteur": "agence",
+      "domaine": "adcrate.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2026-12-26"
+    },
+    {
       "id": "2a43288c3705",
       "url": "https://growthubagency.notion.site/PILLAR-5-SYNTHESIS-PRODUCTION-BRIEFS-Prompts-9-10-35df06a5b3df802a9b5de31b04e437f8",
       "titre": "Template Notion : Synthèse stratégique et briefs de production publicitaire",
@@ -5492,7 +5535,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-25T00:20:16+00:00",
+  "mis_a_jour_le": "2026-12-26T00:10:52+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
