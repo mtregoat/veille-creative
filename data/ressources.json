@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "bee4433710e1",
+      "url": "https://docs.google.com/document/d/12hmu5KKR7AoEB3H_Pdcz8Tr08988jx7UYlVlatPu6zg/edit?usp=sharing",
+      "titre": "Template - Creative Strategy Workflow",
+      "resume": "Un document Google Docs à dupliquer conçu pour structurer le workflow de recherche en stratégie créative publicitaire. Il aide à organiser l'analyse de réputation, la bibliothèque de créas et le brief pour vos campagnes ads.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "creative strategy",
+        "template google docs",
+        "workflow créatif",
+        "brief créatif",
+        "ads library"
+      ],
+      "auteur": "",
+      "type_auteur": "autre",
+      "domaine": "docs.google.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-26"
+    },
+    {
       "id": "9bd798a3eaab",
       "url": "https://fr.linkedin.com/posts/bryangoncalves_jai-mis-toutes-mes-connaissances-tiktok-activity-7536316455336742912-429j",
       "titre": "Guide TikTok Ads & IA : 50 pages, 13 skills et 4 agents Claude",
@@ -5535,7 +5557,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-26T00:10:52+00:00",
+  "mis_a_jour_le": "2026-12-26T23:44:16+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
