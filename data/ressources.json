@@ -1,6 +1,114 @@
 {
   "items": [
     {
+      "id": "a00e2902db95",
+      "url": "https://www.benandvic.com/blog/tendances-tiktok-ads-2026",
+      "titre": "Creative Strategy Playbook & Concepts Vidéos E-commerce",
+      "resume": "Un ensemble de guides et swipe files téléchargeables créés par une agence social ads (Playbook Creative Strategy et banque de concepts vidéos). Indispensable pour concevoir et scaler des créas sur Meta et TikTok.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "creative strategy",
+        "playbook",
+        "concepts vidéo",
+        "e-commerce",
+        "social ads"
+      ],
+      "auteur": "Ben & Vic",
+      "type_auteur": "agence",
+      "domaine": "benandvic.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 10,
+      "source": "web",
+      "ajoute_le": "2026-12-27"
+    },
+    {
+      "id": "47af1ed817fb",
+      "url": "https://www.benandvic.com/nos-ebooks",
+      "titre": "Ressources et playbooks Creative Strategy & Social Ads - Ben&Vic",
+      "resume": "Un hub de ressources gratuites regroupant des guides, playbooks et outils d'upload massif pour optimiser vos stratégies créatives et vos campagnes social ads.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "creative strategy",
+        "playbook",
+        "social ads",
+        "ugc",
+        "meta ads"
+      ],
+      "auteur": "Ben&Vic",
+      "type_auteur": "agence",
+      "domaine": "benandvic.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 9,
+      "source": "boule de neige",
+      "ajoute_le": "2026-12-27"
+    },
+    {
+      "id": "3b6692b03c96",
+      "url": "https://www.benandvic.com/newsletter/playbook-budget-social-ads-2027",
+      "titre": "Playbook Budget Social Ads 2027",
+      "resume": "Un playbook stratégique proposant une méthode en 5 étapes et 6 décisions clés pour chiffrer et arbitrer son budget publicitaire social ads en intégrant la créa.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "budget social ads",
+        "creative strategy",
+        "meta ads",
+        "scaling",
+        "planification"
+      ],
+      "auteur": "Ben&Vic",
+      "type_auteur": "agence",
+      "domaine": "benandvic.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 9,
+      "source": "boule de neige",
+      "ajoute_le": "2026-12-27"
+    },
+    {
+      "id": "23c1b84f18ca",
+      "url": "https://asana.com/resources/social-media-audit-template?hubs_content=www.hubspot.com%2Fproducts%2Fvoip&hubs_content-cta=nav-solutions-create&hubs_post=blog.hubspot.com%2Fmarketing&hubs_post-cta=free-live-chat-software",
+      "titre": "Votre audit des réseaux sociaux en 7 étapes (modèle inclus) - Asana",
+      "resume": "Un guide méthodique accompagné d'un modèle téléchargeable pour réaliser l'audit complet d'un compte social media. Permet de poser des bases solides avant de concevoir des briefs et concepts de campagne.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "audit social media",
+        "template asana",
+        "stratégie de contenu",
+        "checklist social ads"
+      ],
+      "auteur": "Asana",
+      "type_auteur": "outil",
+      "domaine": "asana.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2026-12-27"
+    },
+    {
+      "id": "9c1394b76a9d",
+      "url": "https://asana.com/templates/social-media-reporting",
+      "titre": "Modèle gratuit de rapport sur les réseaux sociaux - Asana",
+      "resume": "Un template Asana gratuit pour suivre et structurer les performances de ses campagnes sur les plateformes sociales. Utile pour mesurer l'impact des créatives et ajuster sa stratégie.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "reporting social media",
+        "template asana",
+        "kpi social ads",
+        "analyse de performance"
+      ],
+      "auteur": "Asana",
+      "type_auteur": "outil",
+      "domaine": "asana.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "exploration",
+      "ajoute_le": "2026-12-27"
+    },
+    {
       "id": "bee4433710e1",
       "url": "https://docs.google.com/document/d/12hmu5KKR7AoEB3H_Pdcz8Tr08988jx7UYlVlatPu6zg/edit?usp=sharing",
       "titre": "Template - Creative Strategy Workflow",
@@ -5557,7 +5665,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-26T23:44:16+00:00",
+  "mis_a_jour_le": "2026-12-27T23:59:22+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
