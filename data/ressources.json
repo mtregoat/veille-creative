@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "id": "6f4930a81484",
+      "url": "https://fr.linkedin.com/posts/olivier-guillo-079604278_document-activity-7538490745826222080-eF1h",
+      "titre": "Carrousel 5 transformations de visuels publicitaires via IA",
+      "resume": "Un document carrousel swipe file montrant 5 méthodes de déclinaison visuelle pour des produits e-commerce via IA. Utile pour générer rapidement de nouveaux concepts publicitaires.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "ia générative",
+        "visuels ads",
+        "concepts créatifs",
+        "prompt publicitaire"
+      ],
+      "auteur": "Olivier Guillo",
+      "type_auteur": "freelance",
+      "domaine": "fr.linkedin.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "linkedin",
+      "ajoute_le": "2026-12-30"
+    },
+    {
+      "id": "9fe6ab716595",
+      "url": "https://impulsion.com/safe-zone-tiktok",
+      "titre": "Gabarit Safe Zone TikTok 2026 à télécharger",
+      "resume": "Un gabarit gratuit téléchargeable pour superposer les cotes officielles des zones sûres TikTok sur ses montages vidéo. Utile pour éviter que les overlays texte ou CTA soient masqués par l'interface de l'application.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "TikTok Ads",
+        "Safe zone",
+        "Template vidéo",
+        "Montage créa"
+      ],
+      "auteur": "Impulsion",
+      "type_auteur": "agence",
+      "domaine": "impulsion.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2026-12-30"
+    },
+    {
+      "id": "6816338c9226",
+      "url": "https://vivideo.ai/fr/tutoriels/formation-marketing-video",
+      "titre": "Cours gratuit de marketing vidéo : stratégie et création",
+      "resume": "Une mini-formation gratuite en 9 leçons couvrant la stratégie vidéo, les publicités de style UGC et la création d'accroches. Utile pour structurer ses scripts et décliner des formats vidéo pour les réseaux sociaux.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "marketing vidéo",
+        "publicité UGC",
+        "accroches",
+        "stratégie créative",
+        "formation gratuite"
+      ],
+      "auteur": "Vivideo",
+      "type_auteur": "outil",
+      "domaine": "vivideo.ai",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "web",
+      "ajoute_le": "2026-12-30"
+    },
+    {
       "id": "a00e2902db95",
       "url": "https://www.benandvic.com/blog/tendances-tiktok-ads-2026",
       "titre": "Creative Strategy Playbook & Concepts Vidéos E-commerce",
@@ -5665,7 +5729,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-29T03:01:54+00:00",
+  "mis_a_jour_le": "2026-12-30T01:22:17+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
