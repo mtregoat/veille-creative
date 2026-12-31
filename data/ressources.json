@@ -1,6 +1,218 @@
 {
   "items": [
     {
+      "id": "a6a06fc3d264",
+      "url": "https://offers.hubspot.fr/guide-marketing-facebook-instagram",
+      "titre": "Le guide d'introduction au marketing sur Facebook et Instagram",
+      "resume": "Ebook conçu avec Meta fournissant les clés pour structurer ses campagnes publicitaires sur Facebook et Instagram. Très utile pour comprendre la segmentation, le contenu adapté aux formats Meta et l'optimisation des publicités.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "Meta Ads",
+        "Facebook Ads",
+        "Instagram",
+        "social ads"
+      ],
+      "auteur": "HubSpot & Meta",
+      "type_auteur": "outil",
+      "domaine": "offers.hubspot.fr",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "2b44161f9125",
+      "url": "https://offers.hubspot.fr/rapport-tendances-video",
+      "titre": "Rapport sur les tendances vidéo + Modèle de storyboard",
+      "resume": "Un kit incluant une étude sur le marketing vidéo et un modèle pratique pour concevoir ses storyboards. Parfait pour un creative strategist souhaitant scripter et structurer ses créas vidéo et UGC.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "vidéo",
+        "storyboard",
+        "création vidéo",
+        "script"
+      ],
+      "auteur": "HubSpot",
+      "type_auteur": "outil",
+      "domaine": "offers.hubspot.fr",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "4442dc20ac6d",
+      "url": "https://www.moggo.fr/outils/generateur-hook-tiktok",
+      "titre": "Générateur de Hook TikTok",
+      "resume": "Outil interactif gratuit permettant de générer des idées d'accroches percutantes pour TikTok. Idéal pour inspirer la rédaction des premières secondes de vos vidéos UGC.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hook tiktok",
+        "accroche vidéo",
+        "ugc",
+        "générateur de hooks"
+      ],
+      "auteur": "Moggo",
+      "type_auteur": "outil",
+      "domaine": "moggo.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "8e3877907ac7",
+      "url": "https://www.moggo.fr/outils/generateur-description-publicitaire",
+      "titre": "Générateur de Description publicitaire",
+      "resume": "Un outil web gratuit conçu pour générer rapidement des textes d'accompagnement publicitaires avec appel à l'action. Pratique pour accélérer la production d'ad copies.",
+      "categorie": "Copywriting",
+      "tags": [
+        "copywriting",
+        "ad copy",
+        "description pub",
+        "générateur"
+      ],
+      "auteur": "Moggo",
+      "type_auteur": "outil",
+      "domaine": "moggo.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "c50df95653e0",
+      "url": "https://www.moggo.fr/outils/generateur-idees-videos-ugc",
+      "titre": "Générateur d'idées vidéos UGC",
+      "resume": "Générateur en ligne gratuit fournissant des concepts de vidéos UGC axés sur l'engagement et la conversion. Utile pour alimenter la phase d'idéation et les briefs créatifs.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "idées ugc",
+        "générateur de concepts",
+        "video ads",
+        "brief créatif"
+      ],
+      "auteur": "Moggo",
+      "type_auteur": "outil",
+      "domaine": "moggo.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "4c91b3f0ecc3",
+      "url": "https://borispdj.gumroad.com/l/dpksn?recommended_by=search",
+      "titre": "100 Prompts ChatGPT pour marque de vêtements",
+      "resume": "Guide de 100 prompts avancés pour concevoir la direction artistique, les visuels et le branding de marques de mode sans shooting coûteux. Utile aux creative strategists pour générer des concepts visuels et briefs visuels via IA.",
+      "categorie": "IA & outils",
+      "tags": [
+        "prompts chatgpt",
+        "direction artistique",
+        "e-commerce mode",
+        "visuels ia",
+        "brief créatif"
+      ],
+      "auteur": "Boris Pedjiobah",
+      "type_auteur": "freelance",
+      "domaine": "borispdj.gumroad.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "recherche",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "6a73ba4ff542",
+      "url": "https://offers.hubspot.fr/guide-marketing-sur-tiktok",
+      "titre": "Le guide du marketing sur TikTok pour les entreprises",
+      "resume": "Un e-book complet offrant des conseils pratiques pour concevoir du contenu et lancer des campagnes publicitaires sur TikTok. Il propose des méthodologies et des exemples concrets d'entreprises pour optimiser sa présence sur la plateforme.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "tiktok ads",
+        "guide vidéo",
+        "création tiktok",
+        "social ads"
+      ],
+      "auteur": "HubSpot",
+      "type_auteur": "outil",
+      "domaine": "offers.hubspot.fr",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 7,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "a928e3eab248",
+      "url": "https://offers.hubspot.fr/merci/rapport-evolution-marketing-2025",
+      "titre": "Rapport 2025 sur l'évolution du marketing",
+      "resume": "Une étude globale analysant les transformations et nouvelles priorités du marketing pour 2025. Elle apporte des repères utiles pour aligner ses messages et concepts publicitaires sur les attentes actuelles.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "tendances marketing",
+        "rapport 2025",
+        "études de marché",
+        "stratégie publicitaire"
+      ],
+      "auteur": "HubSpot",
+      "type_auteur": "outil",
+      "domaine": "offers.hubspot.fr",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 7,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "a3058c248cae",
+      "url": "https://offers.hubspot.fr/merci/rapport-engagement-instagram-2023",
+      "titre": "Rapport sur l'engagement sur Instagram",
+      "resume": "Un rapport co-réalisé avec Mention analysant les métriques d'engagement et les tendances sur Instagram. Permet au creative strategist de comprendre les performances des formats pour orienter ses créas.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "Instagram",
+        "engagement",
+        "tendances social media",
+        "étude"
+      ],
+      "auteur": "HubSpot & Mention",
+      "type_auteur": "outil",
+      "domaine": "offers.hubspot.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 7,
+      "source": "exploration",
+      "ajoute_le": "2026-12-31"
+    },
+    {
+      "id": "c43e63c1fbf0",
+      "url": "https://growthubagency.notion.site/PILLAR-3-ANGLES-PER-AWARENESS-LEVEL-Prompts-5-6-35df06a5b3df803a952bc57cf2200a2b",
+      "titre": "Framework d'angles publicitaires par niveau de conscience (Prompts & Exemples)",
+      "resume": "Ce document Notion propose une méthode et des prompts pour adapter la structure et les accroches des scripts publicitaires selon le niveau de maturité de la cible. Il fournit des exemples concrets pour éviter d'avoir des créatives uniformes.",
+      "categorie": "Angles & concepts",
+      "tags": [
+        "angles publicitaires",
+        "niveau de conscience",
+        "scripts pub",
+        "prompts creative",
+        "copywriting"
+      ],
+      "auteur": "Growthub Agency",
+      "type_auteur": "agence",
+      "domaine": "growthubagency.notion.site",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2026-12-31"
+    },
+    {
       "id": "6f4930a81484",
       "url": "https://fr.linkedin.com/posts/olivier-guillo-079604278_document-activity-7538490745826222080-eF1h",
       "titre": "Carrousel 5 transformations de visuels publicitaires via IA",
@@ -5729,7 +5941,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-30T01:22:17+00:00",
+  "mis_a_jour_le": "2026-12-31T01:06:16+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
