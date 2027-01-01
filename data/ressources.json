@@ -1,6 +1,203 @@
 {
   "items": [
     {
+      "id": "ac1a024151cd",
+      "url": "https://www.metalyde.com/guide-creas-social-ads-q4-black-friday",
+      "titre": "Créas social ads Q4 et Black Friday : le guide",
+      "resume": "Guide gratuit d'agence axé sur la méthode créative à adopter en e-commerce pour le Black Friday et le Q4. Propose des hooks, formats UGC et Reels pour perforer sur Meta, TikTok et Pinterest.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "Black Friday",
+        "hooks",
+        "UGC",
+        "Social Ads",
+        "e-commerce"
+      ],
+      "auteur": "Metalyde",
+      "type_auteur": "agence",
+      "domaine": "metalyde.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 10,
+      "source": "exploration",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "63032ab184b4",
+      "url": "https://www.theutopia.fr/post/tiktok-ads-guide-ebook-gratuit",
+      "titre": "Le guide ultime TikTok Ads (E-book gratuit)",
+      "resume": "E-book gratuit publié par une agence pour vous accompagner dans la création et la structuration de vos campagnes TikTok Ads. Idéal pour appréhender les codes et formats vidéo spécifiques à la plateforme.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "TikTok Ads",
+        "guide",
+        "livre blanc",
+        "vidéo",
+        "stratégie créative"
+      ],
+      "auteur": "The Utopia",
+      "type_auteur": "agence",
+      "domaine": "theutopia.fr",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 9,
+      "source": "web",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "08c8df175e72",
+      "url": "https://www.metalyde.com/guide-strategie-black-friday-ads",
+      "titre": "Stratégie Black Friday ads : le guide e-commerce",
+      "resume": "Un guide téléchargeable conçu par l'agence Metalyde détaillant la méthodologie pour réussir ses campagnes Meta, Google et Pinterest pendant le Black Friday. Permet de structurer ses concepts créatifs et ses offres e-commerce pour maximiser la rentabilité.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "Black Friday",
+        "Meta Ads",
+        "E-commerce",
+        "Pinterest Ads",
+        "Stratégie publicitaire"
+      ],
+      "auteur": "Metalyde",
+      "type_auteur": "agence",
+      "domaine": "metalyde.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 9,
+      "source": "exploration",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "0e38b18ae8a4",
+      "url": "https://the-browz.com/outils/mockup-publicitaire",
+      "titre": "Générateur de mockup publicitaire gratuit — Instagram, Facebook & TikTok",
+      "resume": "Outil interactif gratuit développé par une agence social ads pour prévisualiser ses créations publicitaires sur Meta et TikTok. Permet de générer et télécharger des rendus PNG réalistes sans inscription.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "mockup",
+        "social ads",
+        "preview pub",
+        "créa vidéo",
+        "format publicitaire"
+      ],
+      "auteur": "The Browz",
+      "type_auteur": "agence",
+      "domaine": "the-browz.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "exploration",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "e4b199a90a54",
+      "url": "https://wearesocial.com/fr/blog/2024/11/think-forward-2025",
+      "titre": "Think Forward 2025 - We Are Social France",
+      "resume": "Un rapport prospectif décryptant les grands changements de comportements et la culture web émergente. Idéal pour trouver des angles créatifs originaux et des concepts publicitaires ancrés dans les tendances.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "rapport de tendances",
+        "culture web",
+        "angles creatifs",
+        "insights"
+      ],
+      "auteur": "We Are Social France",
+      "type_auteur": "agence",
+      "domaine": "wearesocial.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "exploration",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "9f00b0893cd8",
+      "url": "https://the-browz.com/outils/mockup-facebook-ads",
+      "titre": "Générateur de mockup Facebook Ads gratuit",
+      "resume": "Outil gratuit d'agence permettant d'exporter un aperçu exact d'une publicité Facebook Feed avec texte, CTA et visuel. Très utile pour valider l'aspect graphique avant d'intégrer dans le Ads Manager.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "mockup",
+        "facebook ads",
+        "format pub",
+        "preview créa",
+        "social ads"
+      ],
+      "auteur": "The Browz",
+      "type_auteur": "agence",
+      "domaine": "the-browz.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "f4473d4807ca",
+      "url": "https://veinpsycho.gumroad.com/l/vp-ugc-hooks-scripts",
+      "titre": "300 hooks publicitaires et 40 scripts vidéo UGC",
+      "resume": "Un coffre-fort de ressources comprenant 300 accroches visuelles/textuelles et 40 scripts au format UGC pour créer des vidéos publicitaires. Permet de trouver rapidement des concepts et de structurer ses tournages.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks",
+        "scripts UGC",
+        "publicité vidéo",
+        "social ads",
+        "creative testing"
+      ],
+      "auteur": "veinpsycho",
+      "type_auteur": "freelance",
+      "domaine": "veinpsycho.gumroad.com",
+      "langue": "en",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "63c22bc5e8a0",
+      "url": "https://ads.tiktok.com/business/library/TikTok_Whats_Next_2024_Trend_Report.pdf",
+      "titre": "TikTok What's Next 2024 Trend Report",
+      "resume": "Rapport officiel TikTok au format PDF analysant les tendances clés et l'efficacité des hooks publicitaires sur la plateforme. Utile pour comprendre la mécanique d'accroche à 5 secondes et adapter ses créas.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "TikTok",
+        "rapport de tendances",
+        "hooks",
+        "créa vidéo",
+        "social ads"
+      ],
+      "auteur": "TikTok",
+      "type_auteur": "outil",
+      "domaine": "ads.tiktok.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2027-01-01"
+    },
+    {
+      "id": "8065ec11948d",
+      "url": "https://ads.tiktok.com/business/library/TikTokCreatorMarketplace_Making_Creator_Marketing_Easy.pdf",
+      "titre": "TikTok Creator Marketplace: Making Creator Marketing Easy",
+      "resume": "Rapport d'étude PDF analysant plus de 300 vidéos de créateurs ultra-performantes sur TikTok. Fournit les principes clés pour structurer des vidéos UGC et élaborer des scripts efficaces.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "TikTok",
+        "UGC",
+        "créateurs",
+        "hooks",
+        "script vidéo"
+      ],
+      "auteur": "TikTok",
+      "type_auteur": "outil",
+      "domaine": "ads.tiktok.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2027-01-01"
+    },
+    {
       "id": "a6a06fc3d264",
       "url": "https://offers.hubspot.fr/guide-marketing-facebook-instagram",
       "titre": "Le guide d'introduction au marketing sur Facebook et Instagram",
@@ -5941,7 +6138,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2026-12-31T01:06:16+00:00",
+  "mis_a_jour_le": "2027-01-01T01:26:35+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
