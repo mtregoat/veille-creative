@@ -1,6 +1,223 @@
 {
   "items": [
     {
+      "id": "d5ac73b0b052",
+      "url": "https://dhsdigital.substack.com/p/black-friday-2025-notre-strategie",
+      "titre": "Kit Black Friday 2025 : Veille créative, calculateur de volume & templates Canva",
+      "resume": "Un kit de ressources proposé par l'agence DHS Digital incluant une veille créative pub, un calculateur de volume créa et des templates Canva. Très précieux pour concevoir et décliner des ad creatives performantes.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "black friday",
+        "templates canva",
+        "meta ads",
+        "social ads",
+        "veille créative"
+      ],
+      "auteur": "DHS Digital",
+      "type_auteur": "agence",
+      "domaine": "dhsdigital.substack.com",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 10,
+      "source": "recherche",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "400029eed801",
+      "url": "https://www.theutopia.fr/en/post/101-hooks-tiktok-pour-dominer-en-2025-2026",
+      "titre": "101 hooks TikTok pour dominer en 2025-2026",
+      "resume": "Banque de 101 accroches TikTok proposée par une agence pour captiver l'attention dès les premières secondes. Idéale pour rédiger des scripts UGC et tester de nouveaux hooks en social ads.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks tiktok",
+        "ugc",
+        "scripts vidéo",
+        "accroches publicitaires",
+        "tiktok ads"
+      ],
+      "auteur": "Utopia",
+      "type_auteur": "agence",
+      "domaine": "theutopia.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "exploration",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "024b68c1e5aa",
+      "url": "https://www.theutopia.fr/post/101-hooks-instagram-reels-pour-2025-2026-capter-lattention-et-performer",
+      "titre": "101 hooks Instagram Reels pour 2025-2026 : capter l’attention et performer",
+      "resume": "Répertoire de 101 hooks créatifs optimisés pour les formats courts Instagram Reels et Meta Ads. Indispensable pour structurer les premières secondes des créas vidéo.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "instagram reels",
+        "hooks video",
+        "meta ads",
+        "accroches reels",
+        "formats courts"
+      ],
+      "auteur": "Utopia",
+      "type_auteur": "agence",
+      "domaine": "theutopia.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "exploration",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "68bcbbff6fc6",
+      "url": "https://www.theutopia.fr/en/post/performer-sur-tiktok-a-noel-guide-gratuit-strategies-pour-les-entreprises",
+      "titre": "Guide gratuit : Performer sur TikTok à Noël",
+      "resume": "Guide stratégique publié par l'agence The Utopia pour optimiser la présence et les campagnes TikTok pendant la période des fêtes. Permet d'anticiper les formats et angles créatifs saisonniers pertinents.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "tiktok ads",
+        "stratégie créative",
+        "fêtes",
+        "guide gratuit"
+      ],
+      "auteur": "The Utopia",
+      "type_auteur": "agence",
+      "domaine": "theutopia.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 9,
+      "source": "exploration",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "ea19c50ce15d",
+      "url": "https://brainlabclub.substack.com/p/exploser-sa-croissance-en-2025",
+      "titre": "Masterclass offerte : Méthode d'acquisition et stratégie créative 2025",
+      "resume": "Une formation vidéo offerte par l'agence Brainlab abordant la stratégie créative, les offres et le creative testing. Idéal pour structurer les campagnes d'acquisition social ads d'une marque.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "masterclass",
+        "stratégie créative",
+        "creative testing",
+        "growth"
+      ],
+      "auteur": "Brainlab",
+      "type_auteur": "agence",
+      "domaine": "brainlabclub.substack.com",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 9,
+      "source": "recherche",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "5bb848a3d681",
+      "url": "https://www.theutopia.fr/post/tiktok-meta-linkedin-quel-reseau-pour-quel-objectif-en-2025-guide-gratuit",
+      "titre": "TikTok, Meta, LinkedIn... Quel réseau pour quel objectif en 2025 ?",
+      "resume": "Guide gratuit édité par une agence comparant les différents réseaux sociaux pour aligner ses objectifs marketing et ses canaux de diffusion. Utile pour orienter sa stratégie média et adapter ses concepts créatifs.",
+      "categorie": "Tendances marketing & social",
+      "tags": [
+        "stratégie social media",
+        "tiktok ads",
+        "meta ads",
+        "linkedin ads",
+        "guide gratuit"
+      ],
+      "auteur": "Utopia",
+      "type_auteur": "agence",
+      "domaine": "theutopia.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "ba3db8de5901",
+      "url": "https://www.theutopia.fr/post/120-hooks-social-media-b2b-qui-convertissent",
+      "titre": "120 hooks Social Media B2B qui ne sonnent pas cringe",
+      "resume": "Liste de 120 accroches adaptées au marketing B2B pour générer des rendez-vous sans paraître agressif. Très pratique pour concevoir des publicités vidéo et des visuels statiques ciblés.",
+      "categorie": "Hooks & accroches",
+      "tags": [
+        "hooks b2b",
+        "social ads",
+        "copywriting",
+        "accroches linkedin",
+        "b2b marketing"
+      ],
+      "auteur": "Utopia",
+      "type_auteur": "agence",
+      "domaine": "theutopia.fr",
+      "langue": "fr",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "exploration",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "8ae78beb8bfd",
+      "url": "https://www.theutopia.fr/e-book/quel-reseau-social-pour-quel-objectif-en-2026-guide",
+      "titre": "Quel réseau social pour quel objectif en 2025 – Guide à télécharger",
+      "resume": "Un e-book conçu par une agence social media pour arbitrer la répartition budgétaire et le choix des plateformes. Idéal pour aligner sa stratégie créative et ses formats pub sur Meta, TikTok et LinkedIn.",
+      "categorie": "Stratégie créative & briefs",
+      "tags": [
+        "stratégie social media",
+        "plateformes ads",
+        "meta",
+        "tiktok",
+        "objectifs marketing"
+      ],
+      "auteur": "The Utopia",
+      "type_auteur": "agence",
+      "domaine": "theutopia.fr",
+      "langue": "fr",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "boule de neige",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "c7fd2d3c4a15",
+      "url": "https://gumroad.com/l/tiktok-ads-2025",
+      "titre": "Le guide ultime TikTok Ads 2025 & Toolkit Notion",
+      "resume": "Ebook complet accompagné d'un toolkit Notion pour concevoir et lancer des campagnes publicitaires performantes sur TikTok. Permet d'optimiser ses concepts vidéo et stratégies média.",
+      "categorie": "Créas & formats pub",
+      "tags": [
+        "tiktok ads",
+        "notion toolkit",
+        "guide ebook",
+        "social ads"
+      ],
+      "auteur": "Gumroad Creator",
+      "type_auteur": "autre",
+      "domaine": "gumroad.com",
+      "langue": "en",
+      "acces": "email",
+      "pertinence": 8,
+      "source": "recherche",
+      "ajoute_le": "2027-01-02"
+    },
+    {
+      "id": "ad4c4c32248c",
+      "url": "https://prizmad.com/guides/ugc-script",
+      "titre": "Template de script UGC et brief créateur",
+      "resume": "Un kit gratuit contenant un modèle de script UGC structuré en 5 étapes pour formats 15s et 30s, deux exemples complets et un brief créateur d'une page. Idéal pour cadrer rapidement la rédaction de scripts vidéo et briefer vos créateurs.",
+      "categorie": "UGC & vidéo",
+      "tags": [
+        "script ugc",
+        "template",
+        "brief créateur",
+        "vidéo publicitaire",
+        "hooks"
+      ],
+      "auteur": "Prizmad",
+      "type_auteur": "outil",
+      "domaine": "prizmad.com",
+      "langue": "en",
+      "acces": "libre",
+      "pertinence": 8,
+      "source": "web",
+      "ajoute_le": "2027-01-02"
+    },
+    {
       "id": "ac1a024151cd",
       "url": "https://www.metalyde.com/guide-creas-social-ads-q4-black-friday",
       "titre": "Créas social ads Q4 et Black Friday : le guide",
@@ -6138,7 +6355,7 @@
       "langue": "en"
     }
   ],
-  "mis_a_jour_le": "2027-01-01T01:26:35+00:00",
+  "mis_a_jour_le": "2027-01-02T01:14:52+00:00",
   "site": {
     "titre": "Veille Créative",
     "sous_titre": "Les lead magnets des agences : guides, templates, swipe files, banques de hooks et rapports gratuits pour la pub sur les réseaux. Actualisé chaque jour.",
